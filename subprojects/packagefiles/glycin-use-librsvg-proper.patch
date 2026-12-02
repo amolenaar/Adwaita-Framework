@@ -1,0 +1,12 @@
+diff --git a/glycin-loaders/glycin-svg/Cargo.toml b/glycin-loaders/glycin-svg/Cargo.toml
+index 8e56d27..e6c5138 100644
+--- a/glycin-loaders/glycin-svg/Cargo.toml
++++ b/glycin-loaders/glycin-svg/Cargo.toml
+@@ -19,6 +19,6 @@ glycin-utils = { workspace = true, features = [
+     "loader-utils",
+     "external",
+ ] }
+-rsvg = { package = "librsvg-rebind", version = "0.3.0" }
++rsvg = { package = "librsvg", version = "2.63.4" }
+ gufo-svg.workspace = true
+ gufo-common.workspace = true
