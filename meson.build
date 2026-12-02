@@ -100,6 +100,7 @@ subproject('glycin', default_options: [
   'introspection=' + introspection_bool,
   'libglycin=true',
   'libglycin-gtk4=false',
+  'glycin-thumbnailer=false',
   'vapi=false',
   'tests=false'
 ])
