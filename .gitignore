@@ -2,6 +2,7 @@ subprojects/*/
 subprojects/.wraplock
 subprojects/gvdb.wrap
 subprojects/ministream.wrap
+subprojects/libsass.wrap
 subprojects/sassc.wrap
 !subprojects/packagefiles/
 _install/
